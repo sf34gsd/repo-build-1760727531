@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: repo-build-1760727531
+  annotations:
+    github.com/project-slug: sf34gsd/repo-build-1760727531
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
